@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "taigagun",
+  "version": "${version}",
+  "name": "Taiga Blaster",
+  "description": "An infinite-ammo blaster found in taiga village chests.",
+  "icon": "assets/taigagun/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.taigagun.TaigaGunMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

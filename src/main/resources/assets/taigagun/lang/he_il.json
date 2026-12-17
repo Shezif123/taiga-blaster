@@ -1,0 +1,6 @@
+{
+  "item.taigagun.taiga_blaster": "אקדח הטייגה",
+  "item.taigagun.taiga_blaster.lore": "10 נזק • תחמושת אינסופית",
+  "death.attack.taiga_blaster": "%1$s נורה על ידי %2$s",
+  "death.attack.taiga_blaster.player": "%1$s נורה על ידי %2$s"
+}

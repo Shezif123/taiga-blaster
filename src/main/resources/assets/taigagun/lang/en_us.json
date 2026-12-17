@@ -1,0 +1,6 @@
+{
+  "item.taigagun.taiga_blaster": "Taiga Blaster",
+  "item.taigagun.taiga_blaster.lore": "10 damage • Infinite ammo",
+  "death.attack.taiga_blaster": "%1$s was blasted by %2$s",
+  "death.attack.taiga_blaster.player": "%1$s was blasted by %2$s"
+}
